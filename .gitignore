@@ -1,0 +1,27 @@
+# Backend - .NET
+backend/bin/
+backend/obj/
+backend/*.user
+backend/.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Frontend - Node / Angular
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+*.png
+*.jpg
+*.jpeg
